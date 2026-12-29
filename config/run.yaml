@@ -1,0 +1,9 @@
+# Limits shared by every run. To change one just for yourself, set it in run.local.yaml (ignored by git).
+# The cost cap per run is set per model in models.yaml.
+max_steps: 200                  # model calls per run
+shell_timeout_s: 120            # per run_shell call
+tool_output_max_chars: 20000    # longer tool output is truncated
+sbx_template: compting-task:v1  # built by sandbox/build_template.sh
+
+# No run starts if it could push total spend in runs/ past this.
+budget_usd: {anthropic: 15.00, openai: 10.00}

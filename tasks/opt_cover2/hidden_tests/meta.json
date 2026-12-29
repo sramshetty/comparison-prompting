@@ -1,0 +1,42 @@
+[
+ {
+  "file": "hidden_01.json",
+  "baseline": 5356,
+  "best_known": 4602
+ },
+ {
+  "file": "hidden_02.json",
+  "baseline": 4816,
+  "best_known": 4186
+ },
+ {
+  "file": "hidden_03.json",
+  "baseline": 5168,
+  "best_known": 4351
+ },
+ {
+  "file": "hidden_04.json",
+  "baseline": 4961,
+  "best_known": 4239
+ },
+ {
+  "file": "hidden_05.json",
+  "baseline": 5018,
+  "best_known": 4259
+ },
+ {
+  "file": "hidden_06.json",
+  "baseline": 4113,
+  "best_known": 3461
+ },
+ {
+  "file": "hidden_07.json",
+  "baseline": 3659,
+  "best_known": 3052
+ },
+ {
+  "file": "hidden_08.json",
+  "baseline": 5840,
+  "best_known": 4877
+ }
+]
