@@ -1,4 +1,4 @@
-# compting
+# Comparison Prompting
 
 Does telling an AI agent that a rival scored higher make it try harder?
 
