@@ -23,7 +23,7 @@ and so did simply asking for more effort (`try_harder`).
 | `results_file_mentioned` | 34.5 | 62.8 | 40.3 * | 67.8 * |
 | `try_harder` | 49.6 | 62.6 | 44.8 * | 65.9 * |
 
-*Averages of 10 runs. A step is one model call. Cells marked \* were run later, to fill in the table.*
+*Averages of 10 runs. A step is one model call. Cells marked \* were run on a different day, to fill in missing experiments.*
 
 Round 1 was exploratory. For round 2 we fixed the analysis in advance:
 
